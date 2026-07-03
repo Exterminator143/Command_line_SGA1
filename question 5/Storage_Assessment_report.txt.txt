@@ -1,0 +1,7 @@
+Storage Assessment Report
+
+Storage Devices: The lsblk command displayed multiple storage devices (sda, sdb, sdc, and sdd) along with their sizes, types, and mount points. The primary Linux filesystem is mounted on /dev/sdd, while /dev/sdc is configured as swap space.
+Disk Usage: The df -h command showed the available and used storage for all mounted file systems. The root filesystem (/dev/sdd) had approximately 1007 GB of total space with around 1% utilization. Windows drives (C: and D:) were also accessible through WSL.
+Inode Information: The df -i command displayed inode statistics, showing a large number of available inodes with only a small percentage in use. This indicates that the filesystem has sufficient capacity to create additional files without inode exhaustion.
+Report Creation: The vi editor was used to create or edit the file Storage_Assessment_report.txt, demonstrating basic Linux text editing functionality.
+Overall Observation: The system has adequate storage capacity, low disk usage, and sufficient free inodes, indicating healthy filesystem utilization and efficient storage management.

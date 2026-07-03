@@ -1,0 +1,56 @@
+Brief Observations 
+
+echo "linux" > original.txt
+Creates a new file named original.txt.
+Writes the text "linux" into the file.
+Overwrites the file if it already exists.
+Used for creating and initializing files.
+
+ln original.txt hardlink.txt
+
+Creates a hard link to the original file.
+Both filenames share the same inode number.
+Changes made through either file are reflected in both.
+Deleting one name does not delete the data until all hard links are removed.
+
+ln -s original.txt symlink.txt
+
+Creates a symbolic (soft) link.
+The link stores the pathname of the target file.
+It has its own inode number.
+Becomes broken if the target file is deleted.
+
+ls -li
+
+Lists files with detailed information and inode numbers.
+Helps distinguish hard links from symbolic links.
+Confirms shared or separate inode numbers.
+Useful for studying Linux file systems.
+
+stat original.txt
+
+Displays detailed metadata of the file.
+Shows inode number, permissions, owner, timestamps, and link count.
+Confirms the number of hard links.
+Useful for file system analysis.
+
+rm original.txt
+
+Deletes the original filename from the directory.
+Does not remove file data if hard links still exist.
+Causes symbolic links pointing to the file to become invalid.
+Decreases the hard link count by one.
+
+cat sym_link.txt
+
+Attempts to display the contents of the symbolic link.
+In the screenshot, the filename is mistyped (sym_link.txt instead of symlink.txt).
+If the correct name were used after deletion, it would still fail because the symbolic link is broken.
+Returns "No such file or directory."
+
+cat original.txt
+
+Attempts to display the original file.
+Fails because the file has already been deleted.
+Linux reports "No such file or directory."
+Confirms successful deletion of the original filename.

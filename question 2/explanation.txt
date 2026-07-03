@@ -1,0 +1,59 @@
+1. umask
+Displays the default permission mask for newly created files and directories.
+The output 0022 indicates that write permission is removed for the group and others.
+New files are created with 644 permissions and directories with 755 permissions.
+It helps maintain default security settings in the system.
+
+2. mkdir Projectworkspace
+Creates a new directory named Projectworkspace.
+This directory serves as the main workspace for the project.
+It is created with default permissions based on the current umask.
+No output is shown if the command executes successfully.
+
+3. cd Projectworkspace
+Changes the current working directory to Projectworkspace.
+All subsequent commands are executed inside this directory.
+It helps organize project files in a dedicated workspace.
+The terminal prompt changes to reflect the new location.
+
+4. mkdir Docs Source Backup
+Creates three subdirectories: Docs, Source, and Backup.
+Each directory is created with default permissions (755).
+This organizes project files into separate categories.
+Multiple directories can be created using a single command.
+
+5. touch Docs/plan.txt
+Creates an empty file named plan.txt inside the Docs directory.
+If the file already exists, its timestamp is updated.
+The file is created with default permissions (644).
+It is commonly used to create new text or configuration files.
+
+6. ls -i
+Lists the contents of the current directory along with their inode numbers.
+Each file and directory has a unique inode identifier.
+Inodes store metadata such as permissions and ownership.
+This command helps identify filesystem objects uniquely.
+
+7. ls -l
+Displays detailed information about files and directories.
+Shows permissions, owner, group, size, and modification date.
+Confirms the default permissions assigned during creation.
+Useful for checking access rights and file details.
+
+8. chmod 700 Docs
+Changes the permissions of the Docs directory to 700.
+Grants full access only to the owner.
+Removes all permissions for the group and others.
+Enhances security by restricting unauthorized access.
+
+9. ls -ld Docs
+Displays detailed information about the Docs directory only.
+Verifies that the permission change was successful.
+Shows the updated permissions as drwx------.
+Useful for checking directory attributes without listing its contents.
+
+10. umask (Again)
+Displays the current umask value after modifying permissions.
+The output remains 0022, confirming it has not changed.
+Shows that chmod affects only existing files/directories, not the default creation mask.
+Confirms the system's default permission settings remain unchanged.

@@ -1,0 +1,14 @@
+Project Workspace Report
+
+
+Directory Structure: Created a root directory named "Projectworkspace" containing three subdirectories: "Docs", "Source", and "Backup". Inside the "Docs" directory, a file named "plan.txt" was created.
+
+File Permissions: The default permissions for the created directories were drwxr-xr-x (755), based on the current umask. The permissions for the "Docs" directory were later modified to 700 (drwx------) using the chmod command.
+
+Ownership Details: The "Docs", "Source", "Backup" directories and the "plan.txt" file are owned by the user "pranith" and group "pranith".
+
+Umask Value: The current environment umask is 0022.
+
+Inode Information: The ls -i command displayed unique inode numbers for the directories, confirming that each directory has its own inode in the Linux file system.
+
+Explanation of Protection: Setting the "Docs" directory permissions to 700 ensures that only the owner (pranith) has read, write, and execute permissions. Group members and other users cannot access, list, or modify the contents of the directory, thereby protecting the project documents from unauthorized access.

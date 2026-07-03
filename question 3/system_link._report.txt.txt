@@ -1,0 +1,7 @@
+Project Report
+
+Original File: Created a file named original.txt containing the text "linux".
+Hard Link: Created hardlink.txt, which shares the same inode as original.txt, confirming that both names reference the same physical file.
+Symbolic Link: Created symlink.txt, which points to original.txt and has its own separate inode.
+File Information: The stat command showed that original.txt had an inode number of 41982 with a link count of 2, indicating two hard links to the same file.
+Deletion Behavior: After deleting original.txt, hardlink.txt continued to provide access to the file because it references the same inode. The symbolic link became invalid since its target no longer existed.

@@ -1,0 +1,7 @@
+Project Report
+
+File Descriptor Information: The /proc/$$/fd directory was used to display the current shell's file descriptors. Standard input (0), standard output (1), and standard error (2) were all connected to the terminal (/dev/pts/0).
+Output Redirection: A file named output.txt was created using echo, and additional text was appended using the >> operator without overwriting the existing content.
+Error Redirection: An invalid directory listing command (ls abc) redirected the error message to error.txt, demonstrating the use of standard error redirection (2>).
+Combined Output and Error Redirection: The command ls /home abc > output.log 2> error.log successfully stored the directory listing in output.log while saving the error message for the invalid directory in error.log.
+System Resource Limits: The ulimit -a command displayed various process limits, including maximum open files, stack size, virtual memory, CPU time, and user processes, providing information about the operating system's resource management.

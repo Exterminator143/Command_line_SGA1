@@ -1,0 +1,37 @@
+Brief Observations 
+
+1. whoami
+Displays the username of the current logged-in user.
+Confirms the active Linux account.
+Useful for verifying user identity.
+Returned pranith.
+
+2. groups
+Lists all groups associated with the current user.
+Shows user privileges and permissions.
+Indicates membership in the sudo group.
+Useful for checking access rights.
+
+3. echo $SHELL
+Displays the current default shell.
+Returned /bin/bash.
+Confirms the command interpreter in use.
+Useful for shell environment verification.
+
+4. pwd
+Displays the current working directory.
+Returned /mnt/c/Users/Admin.
+Shows the current filesystem location.
+Useful for navigation.
+
+5. ls -ls
+Lists files and directories with detailed information.
+Displays file size, permissions, ownership, and timestamps.
+Identifies directories, files, and symbolic links.
+Useful for examining directory contents.
+
+6. ping -c 4 google.com
+Sends four ICMP echo requests to Google's server.
+Confirms internet connectivity.
+Displays packet transmission statistics and response times.
+Shows 0% packet loss, indicating a stable network connection.

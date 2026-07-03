@@ -1,0 +1,22 @@
+Brief Observations
+
+1. lsblk
+Displays all block storage devices connected to the system.
+Shows device names, sizes, types, and mount points.
+Helps identify disks, partitions, and swap space.
+Useful for examining the storage layout.
+2. df -h
+Displays disk space usage in a human-readable format.
+Shows total, used, and available storage for each mounted filesystem.
+Helps monitor storage utilization.
+Useful for checking available disk space.
+3. df -i
+Displays inode usage for each mounted filesystem.
+Shows total, used, and free inode counts.
+Helps determine whether the filesystem has sufficient inode capacity.
+Useful for troubleshooting inode-related issues.
+4. vi Storage_Assessment_report.txt
+Opens or creates a text file in the vi editor.
+Allows users to edit and save files directly from the terminal.
+Demonstrates command-line text editing.
+Useful for creating reports and configuration files.

@@ -1,0 +1,7 @@
+User Environment Report
+Current User: The logged-in Linux user is pranith, verified using the whoami command.
+User Groups: The user belongs to multiple groups, including sudo, indicating administrative privileges within the system.
+Shell Environment: The active shell is /bin/bash, which provides the command-line interface for executing Linux commands.
+Working Directory: The current directory is /mnt/c/Users/Admin, showing that Ubuntu is running through Windows Subsystem for Linux (WSL) and accessing the Windows filesystem.
+Directory Listing: The ls -ls command displayed files, directories, permissions, symbolic links, file sizes, and ownership information.
+Network Connectivity: The ping command successfully communicated with google.com, receiving all four replies with 0% packet loss, confirming that the system has an active internet connection.

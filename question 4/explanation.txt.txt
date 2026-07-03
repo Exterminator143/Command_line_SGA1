@@ -1,0 +1,37 @@
+Brief Observations 
+
+1. ls -l /proc/$$/fd
+Displays the open file descriptors of the current shell process.
+Shows standard input, output, and error streams.
+Confirms that descriptors 0, 1, and 2 are connected to the terminal.
+Useful for understanding Linux process I/O.
+
+2. echo "Linux" > output.txt
+Creates the file output.txt if it does not exist.
+Writes the text Linux into the file.
+Overwrites existing content if the file already exists.
+Demonstrates standard output redirection.
+
+3. echo "Support Engineer" >> output.txt
+Appends text to the existing file.
+Preserves the previous contents of the file.
+Uses the append operator (>>) instead of overwrite.
+Useful for adding data to log files.
+
+4. ls abc 2> error.txt
+Attempts to list a non-existent directory.
+Redirects the error message to error.txt.
+Prevents the error from appearing on the terminal.
+Demonstrates standard error redirection.
+
+5. ls /home abc > output.log 2> error.log
+Redirects successful command output to output.log.
+Redirects error messages to error.log.
+Separates normal output from error output.
+Demonstrates multiple redirections in a single command.
+
+6. ulimit -a
+Displays the current user's system resource limits.
+Shows values for memory, CPU time, stack size, and open files.
+Helps administrators monitor process limitations.
+Useful for system performance and resource management.
